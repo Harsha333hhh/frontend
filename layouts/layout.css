@@ -1,0 +1,38 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.parent{
+    max-width: 700px;
+    height:700px;
+    margin: auto;
+    border: 2px solid black;
+    margin-top: 100px;
+    /*flex container*/
+    display: flex;
+    /*direction*/
+    /*flex-direction: row; /*by default flex-direction is row, so we need to change it to column to stack the child elements vertically*/
+    /*horizontal*/
+    justify-content:space-around;
+    /*vertical*/
+   /* align-items: center;*/
+   flex-wrap: wrap;
+
+}
+.child{
+    width: 100px;
+    height: 100px;
+}
+.child1{
+    background-color: red;
+    flex-grow: 1;
+}
+.child2{
+    background-color: lightblue;
+    flex-grow: 3;
+}
+.child3{
+    background-color: lightgreen;
+    flex-shrink: 0;
+}

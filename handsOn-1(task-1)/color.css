@@ -1,0 +1,43 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.card{
+    width:300px; 
+    text-align: center;
+
+}
+body{
+    background-color: lightgrey;
+}
+.upper{
+    background-color: lightgrey;
+    width: 350px;
+     margin:100px 70px 0 40px;
+}
+.upper button{
+    background-color: blue;
+    color: white;
+    border: none;
+}
+.row{
+    background-color: white;
+    display: flex;
+    justify-content: space-between;
+    font-size: large;
+}
+.card button{
+    border: none;
+    background-color:gray;
+    color: white;
+}
+footer{
+    border: 1px solid black;
+    background-color: white;
+    text-align: center;
+    color:black;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+}

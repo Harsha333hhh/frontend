@@ -1,0 +1,43 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.body{
+    display:flex;
+    align-items: center;
+    background-color:gray;
+}
+.left{
+    padding: 140px;
+    text-align: center;
+    width:400px;
+    height: 800px;
+    background-color:palevioletred;
+    margin: 25px;
+    margin-bottom: 25px;
+
+}
+.right{
+    text-align: center;
+width: 900px;
+height: 800px; 
+background-color: gray;
+}
+.row{
+    padding: 100px;
+    display: flex;
+    justify-content: space-between;
+    gap:30px;
+    align-items: center ;
+}
+.card{
+    flex-basis: 300px; 
+    flex:0 0 300px;
+    padding: 25px;
+    height: 150px;
+    text-align: center;
+    margin-bottom: 50px;
+    border: 1px solid lightgray;
+    background-color:orange;
+}

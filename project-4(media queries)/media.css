@@ -1,0 +1,48 @@
+@media screen and (max-width: 500px) {
+    body {
+        background-color: green;
+    }
+    #img1{
+        visibility: visible;
+    }
+    #img2{
+        visibility: hidden;
+
+}
+}
+@media screen and (min-width: 501px) {
+    body {
+        background-color:yellow;
+    }
+      #img1{
+        visibility: hidden;
+    }
+    #img2{
+        visibility: hidden;
+
+}
+}
+@media screen and (min-width:700px) {
+    body {
+        background-color:red;
+        color: white;
+    }
+      #img1{
+        visibility: hidden;
+    }
+    #img2{
+        visibility:visible;
+
+}
+}
+
+body{
+    color:black;
+}
+@media print{
+    body{
+        background-color: white;
+        color: black;
+    }
+}
+

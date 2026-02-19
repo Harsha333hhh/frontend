@@ -1,0 +1,38 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+nav{
+background-color: white;
+color: red;
+height:15px;
+}
+.top{
+background-color: red;
+color: white ;
+}
+main{
+    display:flex
+}
+.card{
+    width:300px; 
+    padding: 3px;
+    margin: auto;
+    text-align: center;
+    border: 1px solid lightgray;
+
+}
+.row{
+    background-color: white;
+    display: flex;
+    justify-content: space-between;
+    font-size: large;
+    background-color:maroon;
+    padding: 25px;
+}
+.card button{
+    border: none;
+    background-color:gray;
+    color: white;
+}

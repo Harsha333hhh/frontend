@@ -1,0 +1,22 @@
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+}
+h1{
+    width:700px;
+    text-align: center;
+    border:1px solid black;
+    padding:100px,50px,40px,40px;
+    margin:50px;
+    box-sizing: border-box;
+}
+img{
+    display: block;
+    margin: auto;
+}
+<*-- The above code sets the margin and padding of all elements to 0, and applies the border-box model to all elements. The h1 element is given a width of 700px, centered text, a border, padding, and margin. The img element is set to display as a block and centered using auto margins. -->
+div{
+    text-align: center;
+}
+<*-- The above code centers the content of the div element it also includes img . -->

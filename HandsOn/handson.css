@@ -1,0 +1,60 @@
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    height:2000px;
+}
+img{
+    width:50px;
+    border-radius: 50px;
+    height: 60px;
+    text-align: center;
+}
+.divv{
+    position: relative;
+}
+body{
+    background-color:ashblue;
+}
+div{
+    width: 200px;
+    border: 1px solid black;
+    margin:auto;
+    margin-top: 200px;
+    background-color: lightcyan;
+    height: 400px;
+    text-align: center;
+    padding: 20px;
+    border-radius: 20px;
+}
+#enter{
+    background-color: lightblue;
+    width: 100px;
+    height: 30px;
+    line-height: 30px;
+    border-radius: 10px;
+    margin: auto;
+    margin-top: 20px;
+}
+h5{
+    margin-top: 20px;
+}
+#text{
+    margin-top: 20px;
+}
+.logo{
+    width:50px;
+    height:50px;
+}
+.logotop{
+    position:absolute;
+    top: 10px;
+    left: 10px;
+}
+#logodown{
+    position:fixed;
+    bottom: 100px;
+    right: 100px;
+}
